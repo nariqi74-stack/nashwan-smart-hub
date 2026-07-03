@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nashwan Smart Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="header">
+    <h1>Nashwan Smart Hub</h1>
+    <p>واجهة التلفزيون الذكية</p>
+  </div>
+
+  <div class="grid">
+
+    <div class="card" onclick="openSection('movies')">🎬 الأفلام</div>
+    <div class="card" onclick="openSection('series')">📺 المسلسلات</div>
+    <div class="card" onclick="openSection('kids')">👧 مكتبة شموخ</div>
+    <div class="card" onclick="openSection('games')">🎮 الألعاب</div>
+    <div class="card" onclick="openSection('education')">📚 التعليم</div>
+    <div class="card" onclick="openSection('music')">🎵 الموسيقى</div>
+    <div class="card" onclick="openSection('radio')">📻 الراديو</div>
+    <div class="card" onclick="openSection('tools')">⚙️ الأدوات</div>
+
+  </div>
+
+  <div id="content"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
